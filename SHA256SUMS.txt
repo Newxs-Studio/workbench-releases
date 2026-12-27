@@ -1,0 +1,2 @@
+442a8f2a9e62ac3a6a98cb3dc5a9ddf85dfe98846b170325e2f212b83257421c  WorkBench-Setup-v1.0.0.exe
+3230930feb6ba2c5f5f75c30404b8ab414b0ffd84266cb6a95d86cab55f7eca3  WorkBench-Portable-v1.0.0.zip
