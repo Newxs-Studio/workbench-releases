@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "首个正式公开版本。\n\n- 免费版与专业版共用同一个安装包：默认免费版，免费版永久免费 6 个工具；专业功能统一试用 60 天，输入授权码或导入 .wbkey 后可升级为专业版。\n- 安装版可自行选择安装目录，数据保存在安装目录 data\\；免安装版为独立文件夹 + data\\；卸载时可选择一并删除数据。\n- 界面语言跟随系统，支持简体中文与英文。\n- 发布包包含会议同传离线英文识别模型与 resources/legal 许可文件；本次发布未做代码签名。",
+  "pub_date": "2026-12-27T14:02:28Z",
+  "page": "https://gitee.com/zlsoftware/workbench-releases/releases/tag/v1.0.0",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://gitee.com/zlsoftware/workbench-releases/releases/download/v1.0.0/WorkBench-Setup-v1.0.0.exe",
+      "fallbackUrl": "https://github.com/Newxs-Studio/workbench-releases/releases/download/v1.0.0/WorkBench-Setup-v1.0.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdFlHTW45YUZNejRtSCtYZ2dkcmg3WVM3MGw5Q2NqK29aL21rUlBQZFM2MHFoelg1MWRKcWY1VTFEaWtTR2p3QmVRKzNUd0RROGF1UnhkZ2hyOHBFM0trOFgrSmYrdHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgwMDkzCWZpbGU6V29ya0JlbmNoLVNldHVwLXYxLjAuMC5leGUJdmVyc2lvbjoxLjAuMAo0cGdDOG1UdWJXbm5kMU5VN1Z4M1ZzYWlnZWVBQ3BlWjJSYjVVd1cyYXQyWnpRMVZwZVlXSW9HOU5KdTQyZ0RkL2FTSzNHMDhDL3MybkUyMStWV09CQT09Cg==",
+      "sha256": "442a8f2a9e62ac3a6a98cb3dc5a9ddf85dfe98846b170325e2f212b83257421c",
+      "size": 44459439
+    }
+  }
+}
